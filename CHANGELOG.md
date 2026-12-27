@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-27.7
+- Stripping tool: long website names made only of letters are no longer flagged. Tested with a real 1Password export in Firefox.
+
 ## 2026-12-27.6
 - Stripping tool: closed narrower gaps found in a second review. It now checks every 2FA column, catches usernames that differ slightly from the address, and compares each address with every login in the file.
 - Fewer false alarms, and clearer messages when something is left out or refused.

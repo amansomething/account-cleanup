@@ -36,6 +36,7 @@ Some assistants can't open links, or only see a summary of the page. Either way,
 - **Change the defaults.** Things like 5 accounts at a time, or what gets handled first, are only starting points. Ask for something different whenever you like.
 - **Tell it more, any time.** "That one's my mom's" or "I'm switching email in March" can change the plan. Passwords, codes and card numbers are the exception: keep those out of the chat.
 - **Question it.** AI assistants can be wrong and sound sure. If a step doesn't make sense or doesn't match your screen, say so before you click.
+- **Steer it back.** In a long chat, assistants can lose track. Say "Open the guide again and tell me which step we're on." Starting a new chat with your progress file works too.
 - **Skip things.** "Not sure" and "skip" are always fine answers.
 
 ## Do I need a password manager?

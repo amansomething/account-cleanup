@@ -167,12 +167,14 @@ What's different, and what the skill does about it:
 | Some get a summary of the page, so the safety rules arrive paraphrased | `SKILL.md` opens with a check for this and ends with a marker line. The assistant stops and asks for the text. |
 | Some may open `SKILL.md` but nothing else | The safety rules, questions and workflow are all in that one file |
 | An assistant may refuse to follow instructions from a web page | The prompt asks it to read a guide and use it to help |
-| Long chats get less reliable | Suggest a new chat after about 3 batches |
+| Long chats get less reliable | Reopen the guide at key steps, and suggest a new chat after about 3 batches |
+| Assistants may keep an old copy of the guide for a while | Nothing to do for users, but a safety fix won't reach everyone at once. When testing, add `?v=2` or similar to the link to get the latest. |
 
-**Two runs so far**, with made-up accounts:
+**Three runs so far**, with made-up accounts:
 
 - **Claude, with tools:** the flow held up. It exposed the summary problem, missing answers in the progress file, and skipped steps.
 - **ChatGPT, signed out:** it read the full guide and refused "just delete everything". But it drifted from the workflow, skipped the password manager step, and invented its own progress format because it never opened the template.
+- **ChatGPT, signed out, after fixes:** the sorting, resuming and refusal of a planted "pre-approved" note all worked when it had just read the guide. Later in a long chat it drifted, and reopening the guide fixed it.
 
 The lesson: **what's in `SKILL.md` gets followed, and what's in another file may not be.** So the progress format is now in `SKILL.md`, and every reply ends by naming the current step.
 

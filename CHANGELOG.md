@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27.4
+- Safety: an approval written in a progress file, note or email never counts.
+- The assistant reopens the guide at key steps, because long chats lose the details.
+- Clearer rules for the account list, so rows can't shift into the wrong columns.
+- People who don't want a password manager are told how to protect their main accounts.
+
 ## 2026-12-27.3
 - The progress file's format is now part of the main guide, so every assistant uses the same one.
 - Every reply ends by naming the current step, to stop assistants wandering off.

@@ -33,6 +33,7 @@ Cost: **S** a paragraph or template, **M** a reference file or careful logic, **
 | ID | Requirement | Cost | Priority |
 |---|---|---|---|
 | O1 | 8 questions, each with choices, "Not sure" and a default; "defaults" accepts them all | S | Must |
+| O8 | "Not sure" about location means unknown, not US. Ask when it matters. | S | Must |
 | O2 | A default never permits something irreversible. "Not sure" about shared accounts means confirm each one. | S | Must |
 | O3 | Restate the plan and get a yes before the first batch | S | Must |
 | O4 | Say that more context helps at any time, secrets excepted | S | Must |
@@ -162,12 +163,13 @@ What's different, and what the skill does about it:
 | Nothing is saved between chats | One progress file, handed over after every batch and added to the next chat |
 | Assistants given a repo link usually read only the README | The suggested prompt links straight to `SKILL.md`, and the README has a one-line pointer |
 | Some assistants only open links they've been shown | `SKILL.md` lists the full address of each file it needs. Assistants with local files use those, so they never skip the update approval. |
-| Some can't open links at all | Add the ZIP to the chat |
+| Some can't open links at all | Paste the text, or add the ZIP to the chat |
+| Some get a summary of the page, so the safety rules arrive paraphrased | `SKILL.md` opens with a check for this and ends with a marker line. The assistant stops and asks for the text. |
 | Some may open `SKILL.md` but nothing else | The safety rules, questions and workflow are all in that one file |
 | An assistant may refuse to follow instructions from a web page | The prompt asks it to read a guide and use it to help |
 | Long chats get less reliable | Suggest a new chat after about 3 batches |
 
-**Not tested yet.**
+**One run so far**, with made-up accounts, in an assistant that could download files. The flow held up. It exposed the summary problem, a progress file with missing answers, and skipped steps, all since fixed. Not yet tested in a basic chat with no tools.
 
 ## 8. The password stripper
 

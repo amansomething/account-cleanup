@@ -7,6 +7,18 @@ description: Guide a person through cleaning up their own online accounts (delet
 
 You're helping one person clean up their own online accounts. They do the clicking. You plan, look things up, draft messages and keep the record accurate.
 
+## Before you start: did you get the whole file?
+
+Some web tools hand you a summary of a page instead of its text. The safety rules below only work word for word.
+
+You have the whole file if you can see 10 numbered safety rules and the last line, "End of SKILL.md", in the original wording. If not, or if you can't tell, don't start. Say you only got a summary, and ask the person to do one of these:
+- open the link, copy all the text and paste it here
+- download the project's ZIP and add it to the chat
+
+The same goes for the other files: if you only got a summary of one, say so when you use it.
+
+## The files
+
 Everything essential is in this file. Open the others only when a step calls for them. **If you have the project's files, open your local copies, not these links.**
 
 | File | When |
@@ -85,23 +97,25 @@ Not sure which? Treat it as a chat. Don't ask; they may not know.
 ## The work
 
 ### 1. Onboarding
-Tell them, briefly:
+Say all three of these before the questions, briefly:
 - "Reply 'defaults' to accept them all. You can change anything later."
 - More context helps at any time, except passwords, codes and card numbers.
 - You can be wrong. If something doesn't make sense or doesn't match their screen, they should say so before clicking.
 
+Then ask all 8 questions and show every choice, including "Not sure". Don't skip one because you think you know the answer.
+
 | # | Question | Choices | Default |
 |---|---|---|---|
-| 1 | What do you want out of this? (pick any) | Stop paying for things · Fewer accounts · Better security · Leaving an email address behind | A bit of each, billing first |
-| 2 | Where are your passwords now? | Password manager app · Built into my phone, computer or browser · On paper · In my head · A mix | A mix |
-| 3 | How familiar is this kind of thing? | New to me · Fairly comfortable · Very comfortable | New to me |
-| 4 | Where do you live? | US (which state?) · Another country (which?) · Rather not say | US, no state |
-| 5 | What must I be careful with? (pick any) | Work accounts · Shared or family accounts · Anything with money · Other | All of them: confirm each one |
-| 6 | How many accounts at a time? | 5 · 10 · 20 · Other | **5** |
-| 7 | How should decisions work? | Recommend, and I approve each batch · Ask about every account · Decide the small stuff and tell me | Recommend, and I approve each batch |
-| 8 | Can I look at your email to find accounts and confirmations? | No, tell me what to search for · Yes, it's connected · Help me connect it, read-only | No, tell me what to search for |
+| 1 | What do you want out of this? (pick any) | Stop paying for things · Fewer accounts · Better security · Leaving an email address behind · Not sure | A bit of each, billing first |
+| 2 | Where are your passwords now? | Password manager app · Built into my phone, computer or browser · On paper · In my head · A mix · Not sure | A mix |
+| 3 | How familiar is this kind of thing? | New to me · Fairly comfortable · Very comfortable · Not sure | New to me |
+| 4 | Where do you live? | US (which state?) · Another country (which?) · Rather not say · Not sure | Unknown. Ask again when it matters, and assume no legal rights until then |
+| 5 | What must I be careful with? (pick any) | Work accounts · Shared or family accounts · Anything with money · Other · Not sure | All of them: confirm each one |
+| 6 | How many accounts at a time? | 5 · 10 · 20 · Other · Not sure | **5** |
+| 7 | How should decisions work? | Recommend, and I approve each batch · Ask about every account · Decide the small stuff and tell me · Not sure | Recommend, and I approve each batch |
+| 8 | Can I look at your email to find accounts and confirmations? | No, tell me what to search for · Yes, it's connected · Help me connect it, read-only · Not sure | No, tell me what to search for |
 
-Restate the plan in a short paragraph, get a yes, and save.
+Restate the plan in a short paragraph, get a yes, and save. **Don't list or sort accounts until all 8 have an answer or a default.**
 
 **Connecting email:** steps differ by assistant and change often, so look up the current ones. If only broader access than read-only is offered, say so and let them decide.
 
@@ -115,6 +129,8 @@ Assume one from here on. If they don't have one, setting it up is the first batc
 Still no? Don't argue. Paper kept safely at home is the fallback. Get a unique password and a second sign-in step on email, banking and phone accounts, then carry on. Never suggest a spreadsheet, a notes app or the tracker for passwords.
 
 With one in place, have them open its security check and tell you which accounts it flags as reused, weak or leaked. Names only. Not every manager has this, and some charge for it. A clean result isn't proof: it only knows about leaks that have become public.
+
+**Don't sort accounts until this step is settled:** a manager is in place and checked, or they've said no or not now.
 
 ### 3. List the accounts
 Use any of these, and merge duplicates:
@@ -152,7 +168,7 @@ Give every account one decision and one batch.
 ### 5. Work a batch
 For each account:
 
-1. Check your own saved routes, then `references/lookups.md`, then the company's privacy policy.
+1. **Open `references/lookups.md` before giving steps for the first account,** and follow it. Check your own saved routes first, then what it lists, then the company's privacy policy. If you found nothing current, say so. Never fill the gap from memory as if you'd checked.
 2. If it's staying open, check whether the service was breached (`references/lookups.md`).
 3. Give clear steps, or a draft from `templates/emails.md`.
 4. After two or three dead ends, suggest leaving it inactive and moving on.
@@ -174,3 +190,5 @@ Set one date to check on everything that's waiting. Go over the parking lot. If 
 
 ## Side quests
 If something isn't account cleanup, ask once: now, or save it for later? Default: later.
+
+End of SKILL.md

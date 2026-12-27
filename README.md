@@ -16,9 +16,12 @@ It asks 8 short questions, then works through your accounts 5 at a time. After e
 
 ---
 
-## If your assistant can't open the link
+## If your assistant can't read the link
 
-Download this project (green *Code* button, then *Download ZIP*), add the ZIP file to your chat, and say "Read SKILL.md and help me clean up my accounts."
+Some assistants can't open links, or only see a summary of the page. Either way, do one of these:
+
+- Open [the guide](https://raw.githubusercontent.com/amansomething/account-cleanup/main/SKILL.md) yourself, copy all of it, and paste it into your chat.
+- Download this project (green *Code* button, then *Download ZIP*), add the ZIP file to your chat, and say "Read SKILL.md and help me clean up my accounts."
 
 **Using a desktop assistant that works with folders?** Unzip the download and open the folder in it instead. It saves your progress there, so there's no file to carry around.
 

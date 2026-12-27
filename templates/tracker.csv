@@ -1,0 +1,4 @@
+account,website,decision,batch,status,revisit,notes
+EXAMPLE Streaming,streaming.example,cancel-sub,1,todo,,Still charging monthly
+EXAMPLE Store,store.example,delete,2,done,2027-01-31,Request sent 2026-12-27
+EXAMPLE Old Bank,bank.example,close-financial,9,todo,,Wait for tax forms

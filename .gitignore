@@ -1,0 +1,21 @@
+# Personal data. Never commit anything in here.
+/my-data/
+
+# Password exports, wherever they land.
+*.1pux
+*.csv
+*.tsv
+*.xlsx
+*.kdbx
+*.json
+*.xml
+*.zip
+account-cleanup-progress*
+
+# The only CSVs that belong in this repo.
+!/templates/tracker.csv
+!/tests/sample-inventory.csv
+!/tests/fake-export.csv
+
+.DS_Store
+Thumbs.db

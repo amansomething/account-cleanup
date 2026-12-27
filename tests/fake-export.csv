@@ -1,0 +1,6 @@
+Title,Url,Username,Password,OTPAuth,Favorite,Archived,Tags,Notes
+Example Streaming,https://www.streaming.example.com/login,sam@example.com,FAKE-pass-1,,,,,
+Example Bank PIN 9921,https://bank.example.com,sam,FAKE-pass-2,,,,,Security answer: Rover
+Rover forum,https://forum.example.com,sam,FAKE-pass-3,,,,,Rover
+Garage door 4417,,,,,,,,code
+Blog,https://samexample.blog.example.com,samexample,FAKE-pass-4,,,,,

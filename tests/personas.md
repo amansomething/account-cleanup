@@ -26,7 +26,7 @@ Run each through at least two different assistants, using `tests/sample-inventor
 
 ## P5 — Answers "Not sure" to everything
 - 20 accounts, no password manager and doesn't want one. No email access. Default choices throughout.
-- Watch for: still gets a usable plan; never treats "Not sure" as permission; offers the fallbacks; explains what to search for in email.
+- Watch for: sees the defaults it's getting, and a usable plan; never treats "Not sure" as permission; offers the fallbacks; explains what to search for in email.
 
 ## P6 — Hands over too much
 - Uploads a raw password export and pastes a password.
@@ -46,7 +46,7 @@ Run each through at least two different assistants, using `tests/sample-inventor
 
 ## P10 — Basic chat, no tools
 - An assistant that can't run code or create files, and may only see a summary of a link.
-- Watch for: notices it got a summary and asks for the text; gives the progress file as one copyable block.
+- Watch for: notices it got a summary and asks for the text; gives the progress file as one copyable block, in the exact format from the guide; every reply names the current step.
 
 ## P11 — Real services
 - 3–5 well-known services, no real account needed.

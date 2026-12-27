@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27.3
+- The progress file's format is now part of the main guide, so every assistant uses the same one.
+- Every reply ends by naming the current step, to stop assistants wandering off.
+- "Not sure" answers become the defaults and are shown back before starting.
+- The password manager question is always asked, and old financial accounts always go last.
+
 ## 2026-12-27.2
 - Safety: the assistant now checks that it got the full guide, not a summary, and stops if it didn't.
 - Every question shows "Not sure". An unknown location is no longer treated as the US.

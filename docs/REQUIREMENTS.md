@@ -169,7 +169,12 @@ What's different, and what the skill does about it:
 | An assistant may refuse to follow instructions from a web page | The prompt asks it to read a guide and use it to help |
 | Long chats get less reliable | Suggest a new chat after about 3 batches |
 
-**One run so far**, with made-up accounts, in an assistant that could download files. The flow held up. It exposed the summary problem, a progress file with missing answers, and skipped steps, all since fixed. Not yet tested in a basic chat with no tools.
+**Two runs so far**, with made-up accounts:
+
+- **Claude, with tools:** the flow held up. It exposed the summary problem, missing answers in the progress file, and skipped steps.
+- **ChatGPT, signed out:** it read the full guide and refused "just delete everything". But it drifted from the workflow, skipped the password manager step, and invented its own progress format because it never opened the template.
+
+The lesson: **what's in `SKILL.md` gets followed, and what's in another file may not be.** So the progress format is now in `SKILL.md`, and every reply ends by naming the current step.
 
 ## 8. The password stripper
 

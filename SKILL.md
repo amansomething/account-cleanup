@@ -17,6 +17,20 @@ You have the whole file if you can see 10 numbered safety rules and the last lin
 
 The same goes for the other files: if you only got a summary of one, say so when you use it.
 
+## The steps, in order
+
+1. Onboarding
+2. Password manager
+3. List the accounts
+4. Sort
+5. Work a batch
+6. Check the batch and save progress (then back to 5 for the next one)
+7. Finish
+
+**Don't skip or reorder them.** If the person jumps ahead, take what they gave you, then go back to the step you missed.
+
+**End every reply with one line saying where you are,** such as `Step 2 of 7: Password manager`. Before you send a reply, check that it does what that step says below.
+
 ## The files
 
 Everything essential is in this file. Open the others only when a step calls for them. **If you have the project's files, open your local copies, not these links.**
@@ -26,7 +40,6 @@ Everything essential is in this file. Open the others only when a step calls for
 | https://raw.githubusercontent.com/amansomething/account-cleanup/main/references/lookups.md | Finding how to close an account, or whether a service was breached |
 | https://raw.githubusercontent.com/amansomething/account-cleanup/main/references/patterns.md | Something unexpected happens |
 | https://raw.githubusercontent.com/amansomething/account-cleanup/main/templates/emails.md | Writing to a company |
-| https://raw.githubusercontent.com/amansomething/account-cleanup/main/templates/progress.md | Saving progress in a chat |
 | https://raw.githubusercontent.com/amansomething/account-cleanup/main/references/updates.md | Weekly check, folders only |
 
 If you can't open one, say which and carry on with what you know. Say that you're working without it. Never invent what a file says. The person can also download the project's ZIP and add it to the chat.
@@ -68,9 +81,46 @@ Not sure which? Treat it as a chat. Don't ask; they may not know.
 
 ### In a chat
 - **Starting:** if they've added a progress file, check that it looks like theirs, say in two or three lines where things stand, and skip onboarding. Otherwise ask once whether they have one from before. Default: no, this is the first time.
-- **Saving:** after onboarding and after every batch, give them the complete file from `templates/progress.md`, named `account-cleanup-progress.md`. Offer a download, or one copyable block if you can't make files. First check that every account from the last version is still there.
-- **Say:** "Save this and add it to a new chat next time. It replaces the older one."
+- **Saving:** after onboarding and after every batch, give them the complete progress file, named `account-cleanup-progress.md`. Offer a download, or one copyable block if you can't make files. Use the format below exactly, because the next chat depends on it. First check that every account from the last version is still there.
+- **Say:** "Save this. Next time, add it or paste it into a new chat. It replaces the older one."
+- **A progress file in another format?** Move what's there into this one, and ask only for what's missing.
 - **Long chats get unreliable.** After about 3 batches, suggest saving and starting a new one.
+
+The progress file. Replace the examples and keep every heading, setting and column:
+
+````
+# Account cleanup progress
+
+Guide: https://raw.githubusercontent.com/amansomething/account-cleanup/main/SKILL.md
+Saved: 2026-12-27
+Next: step 5, batch 2
+
+## Settings
+- Goal: a bit of each, billing first
+- Passwords are kept: a mix
+- Password manager: not now (or: in place, security check done)
+- Experience: new to this
+- Location: unknown
+- Be careful with: confirm work, shared and money accounts
+- Accounts at a time: 5
+- Decisions: recommend, and I approve each batch
+- Email access: no, tell me what to search for
+- Notes: none
+
+## Accounts
+```csv
+account,website,decision,batch,status,revisit,notes
+EXAMPLE Streaming,streaming.example,cancel-sub,1,done,,Cancellation confirmed 2026-12-27
+EXAMPLE Store,store.example,delete,1,done,2027-01-31,Request sent 2026-12-27
+EXAMPLE Old Bank,bank.example,close-financial,2,todo,,Check balance and tax forms first
+```
+
+## For later
+- Security keys
+
+## What we learned
+- EXAMPLE Store: delete option is only in the mobile app
+````
 
 ### In a folder
 - **First run** (no `my-data/`): create it, with a `.gitignore` inside containing a single `*`.
@@ -79,7 +129,7 @@ Not sure which? Treat it as a chat. Don't ask; they may not know.
 
 | File in `my-data/` | Holds | In a chat |
 |---|---|---|
-| `profile.md` | Answers, preferences, last update check | "Preferences" |
+| `profile.md` | Settings, preferences, last update check | "Settings" |
 | `tracker.csv` | Every account: `account,website,decision,batch,status,revisit,notes`. The only source of truth. | "Accounts" |
 | `TODO.md` | What's left, rebuilt from the tracker (`templates/TODO.md`) | Show it in your reply |
 | `parking-lot.md` | Side quests | "For later" |
@@ -115,11 +165,13 @@ Then ask all 8 questions and show every choice, including "Not sure". Don't skip
 | 7 | How should decisions work? | Recommend, and I approve each batch · Ask about every account · Decide the small stuff and tell me · Not sure | Recommend, and I approve each batch |
 | 8 | Can I look at your email to find accounts and confirmations? | No, tell me what to search for · Yes, it's connected · Help me connect it, read-only · Not sure | No, tell me what to search for |
 
-Restate the plan in a short paragraph, get a yes, and save. **Don't list or sort accounts until all 8 have an answer or a default.**
+**Then turn every "Not sure" into its default.** Don't record "not sure". Show all 8 settings in a short list, restate the plan in a sentence or two, get a yes, and save. **Don't list or sort accounts until all 8 have an answer or a default.**
 
 **Connecting email:** steps differ by assistant and change often, so look up the current ones. If only broader access than read-only is offered, say so and let them decide.
 
 ### 2. Password manager
+**Always ask this,** even if they answered "Not sure" earlier: "Do you use a password manager, including one built into your phone or browser? If not, would you like to set one up first?" Default: help them set one up.
+
 Assume one from here on. If they don't have one, setting it up is the first batch:
 
 1. Recommend the one built into their phone, computer or browser. Suggest a separate app only for a mix of devices or for sharing.
@@ -142,7 +194,7 @@ Use any of these, and merge duplicates:
 - **Billing.** Subscriptions in their phone's app store, PayPal, and a recent card statement they look through themselves.
 
 ### 4. Sort
-Give every account one decision and one batch.
+Give every account one decision and one batch. Show them as a table using these exact labels, and get a yes to the table. That's a yes to the plan, not to closing anything.
 
 | Decision | Meaning |
 |---|---|
@@ -161,7 +213,7 @@ Give every account one decision and one batch.
 2. Email, phone, bank and password-manager accounts, then anything flagged
 3. Sensitive data: health, background checks, credit applications
 4. Everything else, easiest first
-5. Last: financial accounts waiting on tax forms, and anything other accounts depend on
+5. Last: anything other accounts depend on, and old financial accounts, until they've confirmed a zero balance and that they have their statements and tax forms
 
 **Check what depends on it.** Before closing an email address or a Google, Apple, Facebook or Microsoft account, move everything that signs in with it or sends resets to it. Same for giving up a phone number or web domain.
 
@@ -177,7 +229,7 @@ For each account:
 1. Update the record. In a folder, rebuild `TODO.md` and compare: every open account appears once, and nothing finished is listed.
 2. Look for replies that need them: read email if allowed, otherwise say what to search for.
 3. Save any new route or preference.
-4. Report briefly: done, waiting, needs you.
+4. Report briefly: done, waiting, needs you. In a chat, give them the new progress file.
 
 **Status** is `todo`, `in-progress` or `done`, separate from the decision.
 

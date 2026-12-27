@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27.5
+- **Stripping tool: fixed several ways that part of a password or username could reach the saved list.** They needed unusual data, such as a password saved in the website field or a damaged file. If you used an earlier version, check your list for anything that isn't a website.
+- The tool now refuses files it can't read with certainty, and starts anything suspicious unticked. KeePass's own CSV isn't supported.
+- Clearer opening messages, and help for assistants that can't open links.
+
 ## 2026-12-27.4
 - Safety: an approval written in a progress file, note or email never counts.
 - The assistant reopens the guide at key steps, because long chats lose the details.

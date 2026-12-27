@@ -18,7 +18,7 @@ It asks 8 short questions, then works through your accounts 5 at a time. After e
 
 ## If your assistant can't read the link
 
-Some assistants can't open links, or only see a summary of the page. Either way, do one of these:
+Some assistants can't open links, especially when you're signed out, and some only see a summary of the page. Either way, do one of these:
 
 - Open [the guide](https://raw.githubusercontent.com/amansomething/account-cleanup/main/SKILL.md) yourself, copy all of it, and paste it into your chat.
 - Download this project (green *Code* button, then *Download ZIP*), add the ZIP file to your chat, and say "Read SKILL.md and help me clean up my accounts."
@@ -47,9 +47,9 @@ This works best with one, and it's realistically the only way to keep track long
 
 If you have a password manager and a computer, you don't need to type everything out:
 
-1. Export your passwords as a CSV file. It holds your real passwords, so **don't add it to your chat** or put it in this folder.
+1. Export your passwords as a CSV file, and don't edit it. (KeePass's own CSV format isn't supported.) It holds your real passwords, so **don't add it to your chat** or put it in this folder.
 2. Open [strip-passwords.html](tools/strip-passwords.html), click the download button (*Download raw file*), **turn off your internet**, and open the file you downloaded.
-3. **Read the list it makes before saving.** It keeps only website addresses, but it can miss things. Untick any you'd rather keep to yourself.
+3. **Read the list it makes before saving.** It keeps only website addresses, but a password saved in the wrong place can look like one. Anything suspicious starts unticked. Untick any others you don't recognize or would rather keep to yourself.
 4. Delete the original export and empty your Trash or Recycle Bin.
 5. Close that browser tab, reconnect, and give the finished list to your assistant.
 

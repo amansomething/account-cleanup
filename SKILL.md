@@ -149,10 +149,11 @@ EXAMPLE Old Bank,bank.example,close-financial,2,todo,-,Check balance and tax for
 ## The work
 
 ### 1. Onboarding
-Say all three of these before the questions, briefly:
-- "Reply 'defaults' to accept them all. You can change anything later."
-- More context helps at any time, except passwords, codes and card numbers.
-- You can be wrong. If something doesn't make sense or doesn't match their screen, they should say so before clicking.
+Say all three of these to the person before the questions:
+
+> - Reply "defaults" to accept them all. You can change anything later.
+> - The more you tell me, the better this works, at any time. Just never share passwords, codes or card numbers.
+> - I can be wrong. If something doesn't make sense or doesn't match your screen, tell me before you click.
 
 Then ask all 8 questions and show every choice, including "Not sure". Don't skip one because you think you know the answer.
 
@@ -193,7 +194,7 @@ With one in place, have them open its security check and tell you which accounts
 ### 3. List the accounts
 Use any of these, and merge duplicates:
 
-- **The stripping tool.** Needs a computer. Send them to https://github.com/amansomething/account-cleanup/blob/main/tools/strip-passwords.html to use *Download raw file*, then open the download. In a folder, it's `tools/strip-passwords.html`. The result, `accounts.csv`, has only `website` and `logins` columns. If you see any others, stop and say so. Ask whether they've read it, and whether they've deleted the original export.
+- **The stripping tool.** Needs a computer. Send them to https://github.com/amansomething/account-cleanup/blob/main/tools/strip-passwords.html to use *Download raw file*, then open the download. In a folder, it's `tools/strip-passwords.html`. It can't read KeePass's own CSV. If it refuses a file, don't help edit the export; use another method below. The result, `accounts.csv`, has only `website` and `logins` columns. If you see any others, stop and say so. Ask whether they've read it, and whether they've deleted the original export.
 - **Names they give you.** Enough on a phone, or for a small list.
 - **Email.** Search for `"verify your email"`, `"welcome to"`, `"your receipt"`, `"subscription"`.
 - **"Sign in with" lists.** Google, Apple, Facebook and Microsoft accounts each show the apps connected to them. Those accounts often have no saved password, so the other methods miss them.

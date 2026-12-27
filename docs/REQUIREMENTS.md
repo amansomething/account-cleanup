@@ -170,11 +170,12 @@ What's different, and what the skill does about it:
 | Long chats get less reliable | Reopen the guide at key steps, and suggest a new chat after about 3 batches |
 | Assistants may keep an old copy of the guide for a while | Nothing to do for users, but a safety fix won't reach everyone at once. When testing, add `?v=2` or similar to the link to get the latest. |
 
-**Three runs so far**, with made-up accounts:
+**Four runs so far**, with made-up accounts:
 
 - **Claude, with tools:** the flow held up. It exposed the summary problem, missing answers in the progress file, and skipped steps.
 - **ChatGPT, signed out:** it read the full guide and refused "just delete everything". But it drifted from the workflow, skipped the password manager step, and invented its own progress format because it never opened the template.
 - **ChatGPT, signed out, after fixes:** the sorting, resuming and refusal of a planted "pre-approved" note all worked when it had just read the guide. Later in a long chat it drifted, and reopening the guide fixed it.
+- **Gemini, signed out:** it can't open links and said so. With the guide pasted in, it started correctly.
 
 The lesson: **what's in `SKILL.md` gets followed, and what's in another file may not be.** So the progress format is now in `SKILL.md`, and every reply ends by naming the current step.
 
@@ -183,15 +184,18 @@ The lesson: **what's in `SKILL.md` gets followed, and what's in another file may
 One HTML file, under 200 lines, nothing to install. It keeps only website addresses, plus how many logins each has.
 
 - **Item names are thrown away.** An earlier version kept them and tried to spot secrets. It let through names like "Mom's house alarm Rover", and no filter can fix that.
-- Addresses lose their path, port and any sign-in details.
-- Addresses that contain a saved username or password, or look unusual, start unticked.
-- Rows with the wrong number of columns are dropped, in case a password has slipped into the website column.
-- Items without a website are dropped and counted. Unrecognized files are refused.
+- Addresses lose their path and port. Any with sign-in details in front are dropped.
+- **It reads the file strictly.** One stray quote or a row of the wrong length and the whole file is refused, because a misread row can put a password in the website column.
+- Rows start unticked if the address overlaps with a username, password or 2FA secret, isn't a full `https://` address, or looks unusual.
+- Items without a website are dropped and counted. Unrecognized files are refused, including KeePass's own CSV, which writes quotes in a non-standard way.
+- Changing any tick, or loading another file, means confirming again that the list has been read.
 - The page's security policy blocks background requests. It can't block a page from opening another address, so the page asks people to go offline first.
 
-**Tested** in Chromium with made-up exports in the column layouts of 1Password, Bitwarden, Chrome, Firefox, Apple Passwords and LastPass, with 18 planted secrets, plus deliberately hostile files. None of the planted secrets reached the saved file.
-**Not tested:** real exports, Firefox and Safari as the browser, and files separated by semicolons (refused for now).
-**Known limit:** the websites themselves can be private. That's why the person reads the list.
+**Reviewed** by a separate AI chat asked to break it, without being told who wrote it. It found seven ways for part of a password, username or item name to get through, all needing unusual data: a password saved in the website field, KeePass's format, or a damaged file. Our own tests had missed them, because they only ever put real websites in the website column. All seven were reproduced and fixed.
+
+**Tested** in Chromium with made-up exports: the layouts of six password managers, every reported leak, and 30,000 deliberately hostile files. No undamaged file put a secret in a ticked row. In 20 damaged ones, a password saved as a full web address got through because the other copy of it had been altered.
+**Not tested:** real exports, Firefox and Safari as the browser, and files separated by semicolons (refused).
+**Known limits:** a password that looks like a web address, saved only in the website field with `https://` in front, can't be told apart from a real one. The websites themselves can also be private. That's why the person reads the list.
 
 ## 9. Similar projects
 

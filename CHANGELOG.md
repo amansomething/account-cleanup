@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27.6
+- Stripping tool: closed narrower gaps found in a second review. It now checks every 2FA column, catches usernames that differ slightly from the address, and compares each address with every login in the file.
+- Fewer false alarms, and clearer messages when something is left out or refused.
+
 ## 2026-12-27.5
 - **Stripping tool: fixed several ways that part of a password or username could reach the saved list.** They needed unusual data, such as a password saved in the website field or a damaged file. If you used an earlier version, check your list for anything that isn't a website.
 - The tool now refuses files it can't read with certainty, and starts anything suspicious unticked. KeePass's own CSV isn't supported.

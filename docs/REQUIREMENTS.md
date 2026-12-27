@@ -181,21 +181,21 @@ The lesson: **what's in `SKILL.md` gets followed, and what's in another file may
 
 ## 8. The password stripper
 
-One HTML file, under 200 lines, nothing to install. It keeps only website addresses, plus how many logins each has.
+One HTML file, about 200 lines, nothing to install. It keeps only website addresses, plus how many logins each has.
 
 - **Item names are thrown away.** An earlier version kept them and tried to spot secrets. It let through names like "Mom's house alarm Rover", and no filter can fix that.
-- Addresses lose their path and port. Any with sign-in details in front are dropped.
+- Addresses lose their path and port. Any with sign-in details in front are dropped, and the person is told how many.
 - **It reads the file strictly.** One stray quote or a row of the wrong length and the whole file is refused, because a misread row can put a password in the website column.
 - Rows start unticked if the address overlaps with a username, password or 2FA secret, isn't a full `https://` address, or looks unusual.
 - Items without a website are dropped and counted. Unrecognized files are refused, including KeePass's own CSV, which writes quotes in a non-standard way.
 - Changing any tick, or loading another file, means confirming again that the list has been read.
 - The page's security policy blocks background requests. It can't block a page from opening another address, so the page asks people to go offline first.
 
-**Reviewed** by a separate AI chat asked to break it, without being told who wrote it. It found seven ways for part of a password, username or item name to get through, all needing unusual data: a password saved in the website field, KeePass's format, or a damaged file. Our own tests had missed them, because they only ever put real websites in the website column. All seven were reproduced and fixed.
+**Reviewed** by a separate AI chat asked to break it, without being told who wrote it. It found seven ways for part of a password, username or item name to get through, all needing unusual data: a password saved in the website field, KeePass's format, or a damaged file. Our own tests had missed them, because they only ever put real websites in the website column. All seven were reproduced and fixed. A second round found narrower gaps in the new checks, such as a skipped 2FA column and usernames that differ slightly from the address. Those are fixed too.
 
-**Tested** in Chromium with made-up exports: the layouts of six password managers, every reported leak, and 30,000 deliberately hostile files. No undamaged file put a secret in a ticked row. In 20 damaged ones, a password saved as a full web address got through because the other copy of it had been altered.
+**Tested** in Chromium with made-up exports: the layouts of six password managers, every reported leak, and 30,000 deliberately hostile files. On 6,213 real website addresses with made-up logins, fewer than 1% were flagged by mistake; too many false alarms would teach people to tick without reading. No undamaged file put a secret in a ticked row. In 20 damaged ones, a password saved as a full web address got through because the other copy of it had been altered.
 **Not tested:** real exports, Firefox and Safari as the browser, and files separated by semicolons (refused).
-**Known limits:** a password that looks like a web address, saved only in the website field with `https://` in front, can't be told apart from a real one. The websites themselves can also be private. That's why the person reads the list.
+**Known limits:** a password that looks like a web address, saved only in the website field with `https://` in front, can't be told apart from a real one. Notes and item names aren't compared with addresses, because item names nearly always match. The websites themselves can also be private. That's why the person reads the list.
 
 ## 9. Similar projects
 
